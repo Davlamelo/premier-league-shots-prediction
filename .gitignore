@@ -1,0 +1,54 @@
+# ======================
+# Data files (too large for GitHub)
+# ======================
+data/*.xlsx
+data/*.csv
+data/*.json
+data/*.pkl
+
+# ======================
+# Model files
+# ======================
+models/*.pkl
+models/*.json
+
+# ======================
+# Generated plots (optional — can include some for README)
+# ======================
+# plots/
+
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ======================
+# IDE
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
